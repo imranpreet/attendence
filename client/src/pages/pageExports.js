@@ -1,0 +1,13 @@
+export { default as AdminDashboard } from './AdminDashboard';
+export { default as LeaveApplication } from './LeaveApplication';
+export { default as Login } from './Login';
+export { default as Register } from './Register';
+export { default as StudentDashboard } from './StudentDashboard';
+export { default as LandingPage } from './LandingPage';
+export { default as Profile } from './Profile';
+export { default as MyLeaves } from './MyLeaves';
+export { default as TestPage } from './TestPage';
+export { default as TestResult } from './TestResult';
+export { default as ManageLeaves } from './ManageLeaves';
+export { default as ManageQuestions } from './ManageQuestions';
+export { default as ManageUsers } from './ManageUsers';
